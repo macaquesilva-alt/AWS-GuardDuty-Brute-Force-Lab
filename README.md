@@ -8,6 +8,10 @@ Uma EC2 em sub-rede pública hospeda uma API de homologação de e-commerce. O G
 
 SSH deveria ser acessível apenas pelo escritório e VPN, mas uma regra legada do Security Group permite qualquer origem. A instância usa par de chaves. CloudTrail e VPC Flow Logs estão habilitados. **Não há acesso confirmado no início da investigação.**
 
+## Portfólio profissional
+
+Conheça a [declaração profissional, formação complementar e projetos de estudo](docs/declaracao-profissional.md).
+
 ## Objetivos
 
 - Correlacionar GuardDuty, logs Linux, VPC Flow Logs e CloudTrail.
