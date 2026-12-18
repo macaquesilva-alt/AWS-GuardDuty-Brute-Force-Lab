@@ -10,7 +10,7 @@ SSH deveria ser acessível apenas pelo escritório e VPN, mas uma regra legada d
 
 ## Portfólio profissional
 
-Conheça a [declaração profissional, formação complementar e projetos de estudo](docs/declaracao-profissional.md).
+Consulte a [declaração profissional](docs/declaracao-profissional.md), que apresenta a trajetória em segurança patrimonial, formação complementar em cibersegurança e projetos educacionais.
 
 ## Objetivos
 
